@@ -1,5 +1,4 @@
 
-
 def is_non_empty_string(string:str)->bool:
     striped = string.strip()
     if not striped:
